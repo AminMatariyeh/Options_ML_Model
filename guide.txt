@@ -1,0 +1,3 @@
+Bottom Line
+QuestionAnswerModel working?YesTrade today?No (26% spread)What to wait for?Spread < 15%Which model to trust more?XGBoost when they disagree
+Run it daily. When spread drops below 15% and ensemble is > 55% or < 45%, that's your entry.
